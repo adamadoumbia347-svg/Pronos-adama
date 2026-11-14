@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sous le Baobab — Rencontres de la diaspora africaine</title>
+<meta name="description" content="Le point de rencontre de la diaspora africaine : rencontres près de chez vous, annuaire des membres par ville, pays d'origine et métier, entraide et réseau.">
+<meta name="theme-color" content="#b4472a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b4472a'/%3E%3Cpath d='M32 54V34M32 34c-9 0-17-6-17-14 5-1 9 1 11 4 0-6 3-10 6-12 3 2 6 6 6 12 2-3 6-5 11-4 0 8-8 14-17 14z' fill='none' stroke='%23fff3dc' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#accueil" aria-label="Sous le Baobab, accueil">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="currentColor"/><path d="M32 54V34M32 34c-9 0-17-6-17-14 5-1 9 1 11 4 0-6 3-10 6-12 3 2 6 6 6 12 2-3 6-5 11-4 0 8-8 14-17 14z" fill="none" stroke="#fff3dc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Sous le Baobab</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="nav" aria-label="Navigation principale">
+      <a href="#rencontres">Rencontres</a>
+      <a href="#membres">Membres</a>
+      <a href="#proposer">Proposer</a>
+      <a href="#faq">Questions</a>
+      <a class="btn btn-sm" href="#rejoindre">Rejoindre</a>
+    </nav>
+  </div>
+  <div class="kente" aria-hidden="true"></div>
+</header>
+
+<main id="contenu">
+
+<section class="hero" id="accueil">
+  <div class="wrap hero-in">
+    <div>
+      <p class="eyebrow">Le point de rencontre de la diaspora africaine</p>
+      <h1>Loin du pays,<br>jamais loin <em>des siens</em>.</h1>
+      <p class="lead">Retrouvez-vous autour d'un repas, d'un projet ou d'une idée. Sous le Baobab réunit les Africaines, les Africains et leurs descendants partout dans le monde : rencontres près de chez vous, annuaire des membres, entraide entre compatriotes.</p>
+      <div class="cta">
+        <a class="btn" href="#rencontres">Voir les prochaines rencontres</a>
+        <a class="btn btn-ghost" href="#rejoindre">Créer mon profil</a>
+      </div>
+      <ul class="stats" aria-label="En bref">
+        <li><strong id="stat-rencontres">0</strong><span>rencontres à venir</span></li>
+        <li><strong id="stat-villes">0</strong><span>villes</span></li>
+        <li><strong id="stat-pays">0</strong><span>pays d'origine</span></li>
+      </ul>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <circle cx="200" cy="170" r="150" class="sun"/>
+        <path class="tree" d="M185 370c4-50 2-90-6-120-30 4-62-8-84-34 20-6 40-2 56 8-24-26-30-58-22-86 22 14 38 36 44 62-2-36 8-70 27-92 19 22 29 56 27 92 6-26 22-48 44-62 8 28 2 60-22 86 16-10 36-14 56-8-22 26-54 38-84 34-8 30-10 70-6 120z"/>
+        <path class="ground" d="M40 370h320"/>
+        <g class="people">
+          <circle cx="92" cy="318" r="11"/><path d="M76 370c0-22 7-34 16-34s16 12 16 34z"/>
+          <circle cx="132" cy="324" r="10"/><path d="M118 370c0-19 6-30 14-30s14 11 14 30z"/>
+          <circle cx="268" cy="324" r="10"/><path d="M254 370c0-19 6-30 14-30s14 11 14 30z"/>
+          <circle cx="308" cy="318" r="11"/><path d="M292 370c0-22 7-34 16-34s16 12 16 34z"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap trio">
+    <article>
+      <span class="num">1</span>
+      <h3>Se retrouver</h3>
+      <p>Repas partagés, afterworks, sorties culturelles, tournois : des rencontres en vrai, organisées par les membres, dans votre ville.</p>
+    </article>
+    <article>
+      <span class="num">2</span>
+      <h3>S'entraider</h3>
+      <p>Logement, démarches, emploi, mentorat : trouvez la personne qui est déjà passée par là, et tendez la main à votre tour.</p>
+    </article>
+    <article>
+      <span class="num">3</span>
+      <h3>Bâtir ensemble</h3>
+      <p>Entrepreneurs, étudiants, artistes, soignants : croisez les talents pour monter des projets ici et sur le continent.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="rencontres">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Agenda</p>
+        <h2>Prochaines rencontres</h2>
+      </div>
+      <div class="filters" role="group" aria-label="Filtrer les rencontres">
+        <label>Ville
+          <select id="f-ville"><option value="">Toutes</option></select>
+        </label>
+        <label>Thème
+          <select id="f-theme"><option value="">Tous</option></select>
+        </label>
+      </div>
+    </div>
+    <div class="grid" id="liste-rencontres" aria-live="polite"></div>
+    <p class="empty" id="vide-rencontres" hidden>Aucune rencontre pour ces critères. <a href="#proposer">Proposez la vôtre</a> !</p>
+  </div>
+</section>
+
+<section class="section alt" id="membres">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Annuaire</p>
+        <h2>Les membres</h2>
+      </div>
+      <div class="filters" role="group" aria-label="Filtrer les membres">
+        <label>Recherche
+          <input type="search" id="m-q" placeholder="Nom, métier, ville…">
+        </label>
+        <label>Pays d'origine
+          <select id="m-origine"><option value="">Tous</option></select>
+        </label>
+        <label>Domaine
+          <select id="m-domaine"><option value="">Tous</option></select>
+        </label>
+      </div>
+    </div>
+    <div class="grid grid-4" id="liste-membres" aria-live="polite"></div>
+    <p class="empty" id="vide-membres" hidden>Personne ne correspond encore. <a href="#rejoindre">Soyez la première ou le premier</a> !</p>
+    <p class="note">Les profils marqués « exemple » illustrent le fonctionnement de l'annuaire.</p>
+  </div>
+</section>
+
+<section class="section" id="rejoindre">
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow">Rejoindre</p>
+      <h2>Créez votre profil</h2>
+      <p>Dites qui vous êtes et ce que vous cherchez : votre fiche apparaît dans l'annuaire et les autres membres savent comment vous aider — ou comment vous pouvez les aider.</p>
+      <ul class="checks">
+        <li>Gratuit, sans publicité</li>
+        <li>Vous choisissez ce que vous partagez</li>
+        <li>Supprimable à tout moment</li>
+      </ul>
+      <div class="mine" id="mon-profil" hidden>
+        <p><strong id="mon-nom"></strong>, votre profil est dans l'annuaire.</p>
+        <button class="link" id="suppr-profil" type="button">Supprimer mon profil</button>
+      </div>
+    </div>
+    <form class="card form" id="form-profil" novalidate>
+      <div class="row">
+        <label>Prénom et nom *
+          <input name="nom" required maxlength="60" autocomplete="name">
+        </label>
+        <label>Ville actuelle *
+          <input name="ville" required maxlength="60" autocomplete="address-level2">
+        </label>
+      </div>
+      <div class="row">
+        <label>Pays d'origine *
+          <input name="origine" required maxlength="60" list="pays-liste">
+        </label>
+        <label>Domaine *
+          <select name="domaine" required>
+            <option value="">Choisir…</option>
+            <option>Entrepreneuriat</option>
+            <option>Santé</option>
+            <option>Tech &amp; numérique</option>
+            <option>Études &amp; recherche</option>
+            <option>Arts &amp; culture</option>
+            <option>Droit &amp; finance</option>
+            <option>Artisanat &amp; commerce</option>
+            <option>Autre</option>
+          </select>
+        </label>
+      </div>
+      <label>Quelques mots sur vous
+        <textarea name="bio" rows="3" maxlength="240" placeholder="Votre parcours, vos passions…"></textarea>
+      </label>
+      <label>Ce que vous cherchez
+        <input name="cherche" maxlength="100" placeholder="Mentorat, associés, amis, conseils logement…">
+      </label>
+      <p class="err" role="alert" hidden></p>
+      <button class="btn" type="submit">Publier mon profil</button>
+      <p class="ok" role="status" hidden>Bienvenue sous le baobab ! Votre profil est en ligne dans l'annuaire.</p>
+    </form>
+  </div>
+</section>
+
+<section class="section alt" id="proposer">
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow">Organiser</p>
+      <h2>Proposez une rencontre</h2>
+      <p>Un thiéboudienne du dimanche, un atelier CV, une projection, un match ? Chaque membre peut lancer une rencontre. Elle s'ajoute aussitôt à l'agenda.</p>
+      <ul class="checks">
+        <li>Choisissez un lieu public et accessible</li>
+        <li>Précisez si chacun apporte quelque chose</li>
+        <li>Accueillez les nouveaux venus : c'est la règle de la maison</li>
+      </ul>
+    </div>
+    <form class="card form" id="form-rencontre" novalidate>
+      <label>Titre de la rencontre *
+        <input name="titre" required maxlength="80">
+      </label>
+      <div class="row">
+        <label>Ville *
+          <input name="ville" required maxlength="60">
+        </label>
+        <label>Date *
+          <input name="date" type="date" required>
+        </label>
+      </div>
+      <div class="row">
+        <label>Lieu *
+          <input name="lieu" required maxlength="80" placeholder="Café, salle, parc…">
+        </label>
+        <label>Thème *
+          <select name="theme" required>
+            <option value="">Choisir…</option>
+            <option>Convivialité</option>
+            <option>Business &amp; réseau</option>
+            <option>Culture</option>
+            <option>Entraide</option>
+            <option>Sport</option>
+            <option>Jeunesse &amp; études</option>
+          </select>
+        </label>
+      </div>
+      <label>Description
+        <textarea name="desc" rows="3" maxlength="280"></textarea>
+      </label>
+      <p class="err" role="alert" hidden></p>
+      <button class="btn" type="submit">Ajouter à l'agenda</button>
+      <p class="ok" role="status" hidden>C'est noté ! Votre rencontre figure dans l'agenda.</p>
+    </form>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap narrow">
+    <p class="eyebrow">Questions fréquentes</p>
+    <h2>Bon à savoir</h2>
+    <details open>
+      <summary>À qui s'adresse Sous le Baobab ?</summary>
+      <p>À toute personne de la diaspora africaine — née sur le continent ou ailleurs — ainsi qu'à celles et ceux qui partagent ses cultures. Toutes les origines, langues et générations sont les bienvenues.</p>
+    </details>
+    <details>
+      <summary>Est-ce un site de rencontres amoureuses ?</summary>
+      <p>Non : c'est un réseau communautaire. On s'y retrouve pour l'amitié, l'entraide, la culture et les projets. Le reste, c'est la vie qui décide.</p>
+    </details>
+    <details>
+      <summary>Combien ça coûte ?</summary>
+      <p>L'inscription et l'annuaire sont gratuits. Certaines rencontres peuvent demander une participation aux frais ; c'est alors indiqué par l'organisateur.</p>
+    </details>
+    <details>
+      <summary>Que deviennent mes informations ?</summary>
+      <p>Dans cette version, votre profil, vos rencontres et vos inscriptions sont enregistrés uniquement dans votre navigateur : rien n'est envoyé sur un serveur. Vous pouvez tout effacer à tout moment.</p>
+    </details>
+    <details>
+      <summary>Il n'y a rien dans ma ville, que faire ?</summary>
+      <p>Lancez la première rencontre ! Il suffit d'un lieu, d'une date et de deux ou trois personnes. Les plus belles communautés ont commencé autour d'une seule table.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="kente" aria-hidden="true"></div>
+  <div class="wrap foot-in">
+    <p><strong>Sous le Baobab</strong> — Rencontres de la diaspora africaine</p>
+    <p class="proverbe">« Seul on va plus vite, ensemble on va plus loin. »</p>
+    <button class="link" id="reset" type="button">Effacer mes données sur cet appareil</button>
+  </div>
+</footer>
+
+<datalist id="pays-liste"></datalist>
+<script src="js/app.js"></script>
+</body>
+</html>
