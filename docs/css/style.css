@@ -605,3 +605,5 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 .gloss-terme dt { font-weight: 900; font-size: 1.05rem; scroll-margin-top: 90px; }
 .gloss-terme dd { margin: 6px 0 0; }
 .gloss-terme:target, .gloss-terme:has(dt:target) { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 25%, transparent); }
+.coach-zone { min-height: 290px; }
+@media (max-width: 600px) { .coach-zone { min-height: 335px; } }
