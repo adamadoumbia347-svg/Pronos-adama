@@ -17,7 +17,7 @@ DOCS = pathlib.Path(__file__).resolve().parent.parent / "docs"
 LANGUES = {"fr": "", "en": "en/", "it": "it/"}
 CATEGORIES = {"chien": {"Chien", "Chiot", "Dog", "Puppy", "Cane", "Cucciolo"}, "chat": {"Chat", "Chaton", "Cat", "Kitten", "Gatto", "Gattino"}}
 # Pages de bons plans : utiles, mais hors sujet dans un guide d'éducation
-EXCLUES = {"black-friday-animaux.html", "promos-animaux.html", "produits-tendance-animaux.html"}
+EXCLUES = {"produits-tendance-animaux.html"}
 COMMUNES = {"idees-cadeaux-noel-chien-chat.html"}   # dans les deux guides
 # Sections du guide → articles liés (repère : id de la carte, ou emoji du titre <h2> de la carte)
 SECTIONS = {
@@ -40,14 +40,14 @@ SECTIONS = {
 }
 TXT = {
     "fr": {"lire": "👉 À lire :", "chien": "Tous nos articles sur le chien", "chat": "Tous nos articles sur le chat",
-           "intro": "Nos articles détaillés, étape par étape, et nos comparatifs pour bien choisir le matériel.",
-           "comparatifs": "Nos comparatifs pour bien choisir"},
+           "intro": "Nos articles détaillés, étape par étape, et nos guides pratiques pour bien équiper son animal.",
+           "comparatifs": "Nos guides pratiques"},
     "en": {"lire": "👉 Read:", "chien": "All our dog articles", "chat": "All our cat articles",
-           "intro": "Our detailed step-by-step articles, and our comparisons to help you choose the right gear.",
-           "comparatifs": "Our comparisons to help you choose"},
+           "intro": "Our detailed step-by-step articles, and our practical guides to equipping your pet well.",
+           "comparatifs": "Our practical guides"},
     "it": {"lire": "👉 Da leggere:", "chien": "Tutti i nostri articoli sul cane", "chat": "Tutti i nostri articoli sul gatto",
-           "intro": "I nostri articoli dettagliati passo dopo passo e i confronti per scegliere l'attrezzatura giusta.",
-           "comparatifs": "I nostri confronti per scegliere bene"},
+           "intro": "I nostri articoli dettagliati passo dopo passo e le guide pratiche per attrezzare bene il tuo animale.",
+           "comparatifs": "Le nostre guide pratiche"},
 }
 CARTE = re.compile(r'<a class="card card-link" href="([^"]+)">\s*<span class="icon">(.*?)</span>\s*<span class="tag">([^<]*)</span>\s*<h3>(.*?)</h3>\s*<p>(.*?)</p>\s*</a>', re.S)
 

@@ -3,7 +3,7 @@
   var L = (document.documentElement.lang || "fr").slice(0, 2);
   if (!{ fr: 1, en: 1, it: 1 }[L]) L = "fr";
   var esc = function (s) { var d = document.createElement("div"); d.textContent = s; return d.innerHTML; };
-  var lier = function (el) { if (window.lierProduits) window.lierProduits(el); };
+  var lier = function () {};
 
   // ---------- Données communes ----------
   var METHODES = {
@@ -52,33 +52,6 @@
   }
   function methode(id) { return '<a href="methodes.html#' + id + '">' + esc(METHODES[id][IDX[L]]) + "</a>"; }
   // Produits : libellé + recherche Amazon par langue
-  var PRODUITS = {
-    "longe": [["Longe de 10 m", "longe dressage chien 10m"], ["10 m long line", "long line dog training 10m"], ["Lunghina da 10 m", "lunghina addestramento cane 10 metri"]],
-    "sifflet": [["Sifflet de rappel", "sifflet dressage chien"], ["Recall whistle", "dog training whistle"], ["Fischietto per il richiamo", "fischietto addestramento cane"]],
-    "harnais": [["Harnais en Y", "harnais chien en Y"], ["Y-shaped harness", "y front dog harness"], ["Pettorina a Y", "pettorina cane a Y"]],
-    "jouet-dentition": [["Jouets de dentition", "jouet dentition chiot"], ["Teething toys", "puppy teething toys"], ["Giochi per la dentizione", "giochi dentizione cucciolo"]],
-    "kong": [["Jouet à garnir", "jouet kong chien"], ["Stuffable toy", "kong dog toy"], ["Gioco da riempire", "kong cane"]],
-    "griffoir": [["Griffoir haut et stable", "griffoir chat haut stable sisal"], ["Tall scratching post", "tall sturdy cat scratching post"], ["Tiragraffi alto", "tiragraffi alto stabile"]],
-    "nettoyant-enzymatique": [["Nettoyant enzymatique", "nettoyant enzymatique urine"], ["Enzymatic cleaner", "enzyme cleaner pet urine"], ["Detergente enzimatico", "detergente enzimatico urina"]],
-    "litiere": [["Litière sans parfum", "litière agglomérante sans parfum"], ["Unscented litter", "unscented clumping cat litter"], ["Lettiera non profumata", "lettiera agglomerante non profumata"]],
-    "litiere-lapin": [["Litière végétale", "litière végétale lapin"], ["Paper-based litter", "paper rabbit litter"], ["Lettiera vegetale", "lettiera vegetale coniglio"]],
-    "diffuseur-apaisant": [["Diffuseur apaisant", "diffuseur phéromones apaisant"], ["Calming diffuser", "pheromone calming diffuser"], ["Diffusore calmante", "diffusore feromoni calmanti"]],
-    "tapis-fouille": [["Tapis de fouille", "tapis de fouille chien"], ["Snuffle mat", "snuffle mat dog"], ["Tappeto olfattivo", "tappeto olfattivo cane"]],
-    "jouet-intelligence-chat": [["Jeu d'intelligence", "jouet intelligence chat"], ["Puzzle toy", "cat puzzle toy"], ["Gioco di attivazione", "gioco di attivazione gatto"]],
-    "canne-plumes": [["Canne à plumes", "canne plumes chat"], ["Feather wand", "feather wand cat toy"], ["Canna con piume", "canna con piume gatto"]],
-    "jouets-fourragement": [["Jouets de fourragement", "jouet fourragement oiseau"], ["Foraging toys", "bird foraging toy"], ["Giochi di foraging", "gioco foraging uccelli"]],
-    "jeux-rongeurs": [["Jouets d'enrichissement", "jouets enrichissement rongeurs"], ["Enrichment toys", "small animal enrichment toys"], ["Giochi di arricchimento", "giochi arricchimento roditori"]],
-    "clicker": [["Clicker", "clicker dressage animaux"], ["Clicker", "pet training clicker"], ["Clicker", "clicker addestramento"]],
-    "target-stick": [["Kit clicker + baguette", "clicker target stick"], ["Clicker + target stick", "clicker target stick"], ["Clicker + target stick", "clicker target stick addestramento"]],
-    "friandises": [["Friandises d'éducation", "friandises éducation chien"], ["Training treats", "small soft dog training treats"], ["Premietti", "premietti addestramento cane"]],
-    "friandise-liquide": [["Friandises liquides", "friandise liquide chat"], ["Lickable treats", "lickable cat treats"], ["Snack cremosi", "snack cremoso gatto"]]
-  };
-  function produits(cles) {
-    return cles.map(function (k) {
-      var p = PRODUITS[k][IDX[L]];
-      return '<a class="btn btn-sm aff" data-aff="' + k + '" data-q="' + esc(p[1]) + '" href="#">🛒 ' + esc(p[0]) + "</a>";
-    }).join(" ");
-  }
   function partager(btn, titre) {
     btn.addEventListener("click", function () {
       var url = location.href.split("#")[0];
@@ -260,7 +233,6 @@
         '<p class="muted">« ' + esc(pbTexte) + " »</p>" +
         "<h3>" + esc(T.methodes) + "</h3><ul>" + reco[0].map(function (m) { return "<li>" + methode(m) + "</li>"; }).join("") + "</ul>" +
         "<h3>" + esc(T.lire) + "</h3><p>📖 " + reco[1].map(page).join(" · ") + "</p>" +
-        (reco[2].length ? "<h3>" + esc(T.materiel) + '</h3><div class="btn-row" style="margin-top:8px">' + produits(reco[2]) + "</div>" : "") +
         '<div class="callout"><p>💡 ' + esc(Q.noteAge[rep.age]) + "</p><p>⏱️ " + esc(Q.noteTemps[rep.temps]) + "</p></div>" + vet +
         '<div class="btn-row"><button type="button" class="btn btn-sm partager">' + esc(T.partager) + '</button><button type="button" class="btn btn-sm btn-outline quiz-reset">' + esc(T.recommence) + "</button></div>";
       lier(zone);

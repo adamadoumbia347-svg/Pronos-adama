@@ -1,4 +1,4 @@
-"""Vérifie le site : liens internes, ancres, liens d'affiliation, langues et sitemap.
+"""Vérifie le site : liens internes, ancres, absence de liens commerciaux (affiliation), langues et sitemap.
 
 Usage : python3 tools/verifier_site.py   (code de sortie 1 en cas de problème)
 """
@@ -73,14 +73,10 @@ def main():
                 problemes.append(f"{nom} : fichier introuvable {asset}")
         for a in an.liens:
             href = a["href"]
-            if "aff" in a.get("class", "").split():
+            u = urlparse(href)
+            if "aff" in a.get("class", "").split() or "amazon." in u.netloc or "sponsored" in a.get("rel", ""):
                 nb_aff += 1
-                u = urlparse(href)
-                chemin = a.get("data-chemin")
-                if chemin and (u.netloc not in DOMAINES_AMAZON or u.path != chemin or not a.get("data-aff")):
-                    problemes.append(f"{nom} : lien d'affiliation mal formé ({href})")
-                elif not chemin and (u.netloc not in DOMAINES_AMAZON or u.path != "/s" or not a.get("data-q") or not a.get("data-aff")):
-                    problemes.append(f"{nom} : lien d'affiliation mal formé ({href})")
+                problemes.append(f"{nom} : lien commercial interdit, le site est sans affiliation ({href})")
                 continue
             if href.startswith(("http://", "https://", "mailto:")):
                 continue
@@ -106,7 +102,7 @@ def main():
         loc = BASE + (dossier + "/" if dossier else "") + ("" if fichier == "index.html" else fichier)
         if f"<loc>{loc}</loc>" not in sitemap:
             problemes.append(f"sitemap.xml : {nom} absent")
-    print(f"{len(pages)} pages, {nb_aff} liens d'affiliation vérifiés.")
+    print(f"{len(pages)} pages, {nb_aff} lien commercial (attendu : 0).")
     # Avertissements SEO (non bloquants) : Google coupe les titres et descriptions trop longs
     for nom, p in sorted(pages.items()):
         s = p.read_text(encoding="utf-8")

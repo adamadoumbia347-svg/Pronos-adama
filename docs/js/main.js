@@ -1,65 +1,12 @@
 (function () {
-  var cfg = window.AFFILIATION || {};
-  var boutiques = cfg.boutiques || { fr: { nom: "Amazon.fr", domaine: "amazon.fr", tag: "" } };
   var langue = (document.documentElement.lang || "fr").slice(0, 2);
-  // Boutique du visiteur : pays du navigateur, sinon langue de la page.
-  function boutiqueDuVisiteur() {
-    var parPays = cfg.boutiqueParPays || {};
-    var langues = navigator.languages || [navigator.language || ""];
-    var defaut = (cfg.boutiqueParLangue || {})[langue];
-    if (!boutiques[defaut]) defaut = Object.keys(boutiques)[0];
-    for (var i = 0; i < langues.length; i++) {
-      var pays = (langues[i].split("-")[1] || "").toUpperCase();
-      if (!pays) continue;
-      var code = parPays[pays];
-      if (code && boutiques[code] && boutiques[code].tag) return code;
-      // Visiteur européen dont la boutique n'a pas encore d'identifiant : on l'envoie vers
-      // la boutique de la page si elle en a un, sinon vers la boutique de secours (Amazon.fr livre toute l'Europe).
-      if ((cfg.europe || []).indexOf(pays) !== -1) {
-        if (boutiques[defaut].tag) return defaut;
-        if (cfg.secoursEurope && boutiques[cfg.secoursEurope]) return cfg.secoursEurope;
-      }
-      if (code && boutiques[code]) return code;
-    }
-    return defaut;
-  }
-
-  // Construit chaque lien produit : lien personnalisé si défini, sinon recherche Amazon taguée.
-  function construireLiens(code, racine) {
-    var b = boutiques[code];
-    var perso = (cfg.liensPersonnalises || {})[code] || {};
-    (racine || document).querySelectorAll("a.aff").forEach(function (a) {
-      var id = a.getAttribute("data-aff");
-      var recherche = a.getAttribute("data-q") || a.textContent.trim();
-      var url;
-      var chemin = a.getAttribute("data-chemin");
-      if (id && perso[id]) {
-        url = perso[id];
-      } else if (chemin) {
-        // Page Amazon précise (offres du jour, meilleures ventes…), avec l'identifiant
-        url = "https://www." + b.domaine + chemin;
-        if (b.tag) url += (chemin.indexOf("?") === -1 ? "?" : "&") + "tag=" + encodeURIComponent(b.tag);
-      } else {
-        url = "https://www." + b.domaine + "/s?k=" + encodeURIComponent(recherche);
-        if (b.tag) url += "&tag=" + encodeURIComponent(b.tag);
-      }
-      a.href = url;
-      a.target = "_blank";
-      a.rel = "sponsored nofollow noopener";
-    });
-  }
-
-  var boutique = boutiqueDuVisiteur();
-  construireLiens(boutique);
-  // Pour les contenus ajoutés après le chargement (quiz, calculateur)
-  window.lierProduits = function (racine) { construireLiens(boutique, racine); };
 
   // Articles : sommaire automatique et barre de progression de lecture
   var article = document.querySelector(".container.article");
   if (article) {
     var TXT = { fr: "Sommaire", en: "Contents", it: "Indice" };
     var titres = article.querySelectorAll("h2");
-    if (titres.length >= 3) {
+    if (titres.length >= 3 && !article.querySelector(".toc-art, .gloss-nav")) {
       var details = document.createElement("details");
       details.className = "toc-art";
       details.open = window.innerWidth > 820;
@@ -154,7 +101,7 @@
     var nav = document.querySelector(".site-header .nav");
     if (!nav) return;
     var T = {
-      fr: ["Rechercher", "Rechercher un conseil, une méthode, un produit…", "Aucun résultat. Essayez un autre mot (ex. : rappel, griffoir, chiot).", "Fermer", "résultat", "résultats"],
+      fr: ["Rechercher", "Rechercher un conseil, une méthode, une race…", "Aucun résultat. Essayez un autre mot (ex. : rappel, griffoir, chiot).", "Fermer", "résultat", "résultats"],
       en: ["Search", "Search for a tip, a method, some gear…", "No results. Try another word (e.g. recall, scratching post, puppy).", "Close", "result", "results"],
       it: ["Cerca", "Cerca un consiglio, un metodo, un accessorio…", "Nessun risultato. Prova un'altra parola (es. richiamo, tiragraffi, cucciolo).", "Chiudi", "risultato", "risultati"]
     }[langue] || [];
@@ -340,7 +287,7 @@
   // Apparition des blocs au défilement (seulement sous la ligne de flottaison)
   if (!reduit && "IntersectionObserver" in window) {
     document.documentElement.classList.add("js-motion");
-    var cibles = document.querySelectorAll("main section > .container > h2, main .grid > *, .article h2, .product-box, .callout, .table-wrap, .photo, .chiffres > div, .faq details, .lire-aussi .card");
+    var cibles = document.querySelectorAll("main section > .container > h2, main .grid > *, .article h2, .info-box, .callout, .table-wrap, .photo, .chiffres > div, .faq details, .lire-aussi .card");
     var hauteur = window.innerHeight;
     var io = new IntersectionObserver(function (entrees) {
       entrees.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("vu"); io.unobserve(e.target); } });

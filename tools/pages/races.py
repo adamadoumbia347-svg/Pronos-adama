@@ -15,10 +15,9 @@ import creer_page  # noqa: E402
 e = html.escape
 
 
-def boite(icone, nom, pourquoi, cle, q):
-    return (f'        <div class="product-box">\n          <span class="icon">{icone}</span>\n'
-            f'          <div><strong>{nom}</strong><p>{pourquoi}</p></div>\n'
-            f'          <a class="btn btn-sm aff" data-aff="{cle}" data-q="{q}" href="https://www.amazon.fr/s?k={q.replace(" ", "+")}">Voir les prix</a>\n        </div>\n')
+def boite(icone, nom, pourquoi, cle=None, q=None):
+    return (f'        <div class="info-box">\n          <span class="icon">{icone}</span>\n'
+            f'          <div><strong>{nom}</strong><p>{pourquoi}</p></div>\n        </div>\n')
 
 
 HARNAIS = boite("🦺", "Harnais en Y", "Confortable et sans pression sur la gorge, idéal pour apprendre la marche en laisse.", "harnais", "harnais chien en Y deux anneaux")
@@ -152,7 +151,7 @@ def fiche(r):
 {sections}        <h2>Est-ce la race pour vous ?</h2>
         <ul><li>✅ <strong>Oui si</strong> : {oui}</li><li>❌ <strong>Plutôt non si</strong> : {non}</li></ul>
         <p>Chaque animal est unique : le caractère dépend aussi de son histoire, de sa socialisation et de son éducation. Pensez à l'adoption en refuge ou en association de race, et passez du temps avec des chiens ou des chats de la race avant de vous décider.</p>
-        <h2>Le matériel utile</h2>
+        <h2>Au quotidien : l’équipement adapté</h2>
 {r["produits"]}{faq}        <div class="callout warn"><strong>Santé :</strong> cette fiche donne des repères généraux. Pour toute question sur la santé de votre animal, son alimentation ou les dépistages, demandez conseil à votre vétérinaire.</div>
         <p>Pour aller plus loin : {r["liens"]} · <a href="races.html">toutes nos fiches races</a> · <a href="quel-animal.html">quel animal pour moi ?</a></p>
       </div>

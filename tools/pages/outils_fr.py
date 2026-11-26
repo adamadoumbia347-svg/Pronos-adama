@@ -121,7 +121,7 @@ def budget():
           <li><strong>Garde</strong> : pension, pet-sitter ou proche : pensez-y avant les vacances.</li>
           <li><strong>Imprévus</strong> : un accident ou une maladie arrive. Mettre un peu de côté chaque mois évite les mauvaises surprises.</li>
         </ul>
-        <p>Pour bien préparer l'arrivée : <a href="kit-accueil-chiot.html">la liste du matériel pour un chiot</a> · <a href="promos-animaux.html">les promos animalerie du moment</a> · <a href="quel-animal.html">quel animal est fait pour vous ?</a></p>
+        <p>Pour bien préparer l'arrivée : <a href="kit-accueil-chiot.html">la liste du matériel pour un chiot</a> · <a href="budget-animal.html">calculer son budget</a> · <a href="quel-animal.html">quel animal est fait pour vous ?</a></p>
       </div>
     </section>"""
 

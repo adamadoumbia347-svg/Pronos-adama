@@ -120,12 +120,6 @@ FAQ = {
  ("Comment la nettoyer ?", "Videz-la après chaque séance et lavez-la régulièrement. Les modèles en silicone se nettoient le plus facilement."),
  ("Pochette ou sac banane ?", "La pochette suffit pour la plupart des balades. Le sac banane est pratique si vous portez aussi vos clés, votre téléphone et des sacs."),
 ],
-"black-friday-animaux": [
- ("Quand a lieu le Black Friday 2026 ?", "Le vendredi 27 novembre 2026. Beaucoup d'offres commencent quelques jours avant et se prolongent jusqu'au lundi suivant."),
- ("Que vaut-il la peine d'acheter ?", "Le matériel durable que vous auriez acheté de toute façon : harnais, griffoir, jouets d'occupation, caméra, fontaine."),
- ("Comment repérer une vraie promotion ?", "Comparez avec le prix habituel sur plusieurs jours : un prix barré n'est pas toujours une vraie baisse."),
- ("Faut-il faire des stocks de croquettes ?", "Seulement si vous restez sur la même alimentation et si la date de conservation le permet. Ne changez pas d'alimentation brutalement pour une promotion."),
-],
 "idees-cadeaux-noel-chien-chat": [
  ("Quel cadeau pour un chien qui a déjà tout ?", "Un jouet d'occupation, un jeu de flair ou… du temps : une belle balade où il peut renifler à son rythme."),
  ("Quel cadeau pour un chat ?", "Une canne à plumes, un griffoir ou un arbre à chat, un jeu d'intelligence, ou un coin douillet en hauteur."),

@@ -24,7 +24,8 @@ NOM = "Éduc'Animaux"
 # Statistiques de visite sans cookies (GoatCounter) : tableau de bord sur https://dobam.goatcounter.com
 STATS = ('<!-- stats --><script data-goatcounter="https://dobam.goatcounter.com/count" '
          'async src="https://gc.zgo.at/count.js"></script><!-- /stats -->')
-GUIDES = {"chien.html", "chat.html", "nac.html", "methodes.html"}   # pages piliers : données Article
+GUIDES = {"chien.html", "chat.html", "nac.html", "methodes.html", "langage-corporel-chien.html", "langage-corporel-chat.html"}   # pages piliers : données Article
+DATES = {"langage-corporel-chien.html": "2026-11-26", "langage-corporel-chat.html": "2026-11-26"}  # date de publication des guides piliers
 OUTILS = {"quiz.html", "age-humain.html", "noms-chien-chat.html", "programme-chiot-30-jours.html", "budget-animal.html", "quel-animal.html", "coach-5-minutes.html"}                          # outils en ligne : données WebApplication
 ORGA = {"@type": "Organization", "name": NOM, "url": SITE + "/", "logo": f"{SITE}/img/partage/fr-index.jpg"}
 
@@ -116,7 +117,7 @@ def main():
             if nom in GUIDES or nom.startswith(("race-", "peut-il-", "chat-peut-il-")):
                 blocs += ld({"@type": "Article", "headline": titre, "description": desc, "inLanguage": code, "image": [image],
                              "author": {"@type": "Organization", "name": NOM, "url": SITE + "/"}, "publisher": ORGA,
-                             "mainEntityOfPage": url(prefixe, nom)})
+                             "mainEntityOfPage": url(prefixe, nom), **({"datePublished": DATES[nom], "dateModified": DATES[nom]} if nom in DATES else {})})
             if nom in OUTILS:
                 blocs += ld({"@type": "WebApplication", "name": titre, "description": desc, "url": url(prefixe, nom), "inLanguage": code,
                              "applicationCategory": "LifestyleApplication", "operatingSystem": "Any", "isAccessibleForFree": True,

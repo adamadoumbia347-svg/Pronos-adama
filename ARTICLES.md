@@ -6,15 +6,18 @@ Il n'est pas publié sur le site (seul le dossier `docs/` l'est).
 
 ## Rythme : chaque lundi, 3 articles
 
-Chaque lundi, on publie **1 article de conseil + 2 comparatifs d'achat** :
+Éduc'Animaux est un **site d'information indépendant, sans publicité ni affiliation** : aucun lien
+commercial (Amazon ou autre), aucun bouton « Voir les prix », aucun contenu sponsorisé.
+`tools/verifier_site.py` signale comme problème tout lien commercial.
+
+Chaque lundi, on publie **1 article de conseil + 2 guides pratiques** :
 - l'article de conseil = le premier sujet non coché de « Conseils à venir » ;
-- les 2 comparatifs = les 2 premiers sujets non cochés de « Comparatifs à venir »
+- les 2 guides = les 2 premiers sujets non cochés de « Guides pratiques à venir »
   (on peut en prendre d'autres plus loin dans la liste s'ils sont plus proches du conseil du jour).
 
-**Maillage obligatoire entre les trois** : l'article de conseil renvoie vers les 2 comparatifs
-(dans le texte, là où le matériel est évoqué, et dans « Pour aller plus loin ») ; chaque comparatif
-renvoie vers l'article de conseil et vers au moins un article ou guide existant. C'est ce qui
-transforme un lecteur qui cherche une solution en acheteur, sans surcharger les articles de liens.
+**Maillage obligatoire entre les trois** : l'article de conseil renvoie vers les 2 guides
+(dans le texte et dans « Pour aller plus loin ») ; chaque guide renvoie vers l'article de conseil
+et vers au moins un article ou guide existant.
 
 ## Procédure (pour chacun des 3 articles)
 
@@ -22,9 +25,9 @@ transforme un lecteur qui cherche une solution en acheteur, sans surcharger les 
    Vérifier dans `docs/conseils.html` qu'aucun article ne traite déjà ce sujet (sinon le cocher et passer au suivant).
 2. Écrire le fichier source `articles/AAAA-MM-JJ-<slug>.html` (date du jour),
    au format décrit plus bas. Modèles : `docs/rappel-chien.html` (conseil),
-   `docs/meilleur-harnais-chien.html` (comparatif).
+   `docs/meilleur-harnais-chien.html` (guide pratique).
 3. Publier : `python3 tools/publier_article.py articles/AAAA-MM-JJ-<slug>.html`
-   (publier d'abord les 2 comparatifs, puis l'article de conseil, pour qu'il soit en tête).
+   (publier d'abord les 2 guides, puis l'article de conseil, pour qu'il soit en tête).
 4. Vérifier : `python3 tools/verifier_site.py` doit afficher « Aucun problème ».
 5. Cocher les sujets dans les listes ci-dessous (`- [x]`) et ajouter les articles dans « Articles publiés ».
 6. Commiter sur `main` et pousser (`git push origin main`). GitHub Pages met le site
@@ -34,11 +37,11 @@ transforme un lecteur qui cherche une solution en acheteur, sans surcharger les 
 
 Les articles hebdomadaires sont publiés **en français, en anglais et en italien** : après les 3 articles français,
 écrire les traductions `articles/AAAA-MM-JJ-en-<slug>.html` et `articles/AAAA-MM-JJ-it-<slug>.html` (clé `lang: en` / `lang: it`,
-même slug, catégorie Dog/Puppy/Cat ou Cane/Cucciolo/Gatto, liens Amazon vers amazon.com / amazon.it avec des mots-clés traduits,
+même slug, catégorie Dog/Puppy/Cat ou Cane/Cucciolo/Gatto,
 vouvoiement remplacé par « you » en anglais et le tutoiement en italien comme sur le reste du site italien),
-puis les publier avec `tools/publier_article.py` (comparatifs d'abord). Méthode manuelle (ancienne) : créer
+puis les publier avec `tools/publier_article.py` (guides d'abord). Méthode manuelle (ancienne) : créer
 `docs/en/<slug>.html` et/ou `docs/it/<slug>.html` (même nom de fichier, contenu traduit, `lang` et adresses
-`https://educanimaux.fr/en/…` ou `/it/…`, liens Amazon vers amazon.com ou amazon.it avec des mots-clés traduits),
+`https://educanimaux.fr/en/…` ou `/it/…`),
 ajouter la carte dans `docs/en/conseils.html` / `docs/it/conseils.html`, puis lancer `python3 tools/langues.py`.
 
 ## Photos
@@ -92,37 +95,36 @@ date: 2026-10-15
   `#aversif`), guides (`chien.html`, `chat.html`, `nac.html`) et autres articles.
   Finir par un paragraphe « Pour aller plus loin : … ».
 
-## Comparatifs d'achat (« Quel … choisir ? »)
+## Guides pratiques (« Quel … choisir ? », « Comprendre … »)
 
-- Slug commençant par `meilleur-`, `meilleure-`, `meilleurs-` ou `meilleures-` ; `<p class="meta">… · Guide d'achat · Lecture N min</p>`.
-- **900 à 1 400 mots** : une boîte `callout` « En bref » en haut (la recommandation en 2 phrases),
-  les critères de choix, **un tableau comparatif par type** (`<div class="table-wrap"><table>…`),
-  une section par type avec sa boîte produit, la taille / le bon usage, les erreurs à éviter, « À retenir ».
-- **3 à 6 boîtes produit**, toujours vers des **recherches** Amazon par type de produit.
-  Ne citer une marque ou un modèle que s'il est réel et connu (sinon rester générique) ;
-  pas de prix, de notes ou de classement « n°1 » inventés, pas de faux tests (« nous avons testé… »).
-- Comparer des **types** de produits et dire honnêtement pour qui chacun convient, y compris les limites.
+- Slug existant conservé (`meilleur-…`) pour les anciens guides ; pour les nouveaux, un slug descriptif
+  (ex. `choisir-laisse-chien`, `langage-corporel-chat`). `<p class="meta">… · Guide pratique · Lecture N min</p>`.
+- **900 à 1 400 mots** : une boîte `callout` « En bref » en haut, les critères, **un tableau comparatif par type**
+  (`<div class="table-wrap"><table>…`), une section par type, le bon usage, les erreurs à éviter, « À retenir ».
+- Comparer des **types** de matériel et dire honnêtement pour qui chacun convient, avec les limites.
+  **Aucune marque, aucun prix, aucun lien marchand**, pas de faux tests (« nous avons testé… »).
 
-## Liens d'affiliation
+## Encadrés d'information
 
-- **Articles de conseil : 2 à 4 produits**, seulement s'ils sont réellement utiles au sujet
-  (les comparatifs en ont 3 à 6, voir ci-dessus).
-- Toujours dans une « boîte produit » :
+Pour présenter un type de matériel utile, utiliser un encadré **sans lien** :
 
 ```html
-        <div class="product-box">
+        <div class="info-box">
           <span class="icon">🦺</span>
-          <div><strong>Nom générique du produit</strong><p>Pourquoi il est utile ici, en une phrase honnête.</p></div>
-          <a class="btn btn-sm aff" data-aff="cle-produit" data-q="mots clés recherche amazon" href="https://www.amazon.fr/s?k=mots+cles+recherche+amazon">Voir les prix</a>
+          <div><strong>Nom générique du matériel</strong><p>Pourquoi il est utile ici, en une phrase honnête.</p></div>
         </div>
 ```
 
-- Le lien pointe vers une **recherche** Amazon (`https://www.amazon.fr/s?k=…`), jamais vers un
-  produit précis ni une marque inventée. `data-q` = mêmes mots-clés que `k=`.
-- Ne pas écrire le tag d'affiliation dans le HTML : `docs/js/config.js` l'ajoute automatiquement.
-- `data-aff` : réutiliser une clé existante si le produit existe déjà sur le site
-  (ex. `harnais`, `longe`, `clicker`, `pochette`, `friandises`, `kong`, `tapis-fouille`,
-  `griffoir`, `litiere`, `caisse-transport`, `diffuseur-apaisant`), sinon en créer une en minuscules avec tirets.
+## Règles SEO (Google)
+
+- **Contenu utile et fiable (E-E-A-T)** : répondre vraiment à la question du lecteur, avec des étapes concrètes,
+  des exemples, les limites et le renvoi au vétérinaire pour la santé. Pas de remplissage, pas de chiffres inventés.
+- **Sources** : terminer par un paragraphe `<p class="small muted">Sources : …</p>` citant des références réelles
+  (AVSAB, International Cat Care, RSPCA, ASPCA, articles scientifiques connus…) quand le sujet s'y prête.
+- **Structure** : un seul `<h1>`, 5 à 8 `<h2>`, une boîte « En bref » (réponse directe), une FAQ courte si utile,
+  « À retenir », titres ≤ 65 caractères et descriptions de 70 à 160 caractères (vérifié par `tools/verifier_site.py`).
+- **Maillage interne** : 3 liens minimum vers le glossaire, les méthodes, les guides et les articles proches.
+- Jamais de mention d'outil d'écriture automatique ni du nom de l'auteur sur le site.
 
 ## Conseils à venir
 
@@ -149,9 +151,9 @@ Les sessions du lundi prennent le premier sujet non coché. On peut réordonner 
 - [ ] Chaton qui mord et griffe en jouant
 - [ ] Adopter un chien adulte : les premières semaines
 
-## Comparatifs à venir
+## Guides pratiques à venir
 
-Chaque lundi, les 2 premiers non cochés (entre parenthèses : l'article de conseil lié).
+Chaque lundi, les 2 premiers non cochés (entre parenthèses : l'article de conseil lié). Sans aucun lien marchand.
 
 - [x] Quel harnais choisir pour son chien ? (`meilleur-harnais-chien.html`)
 - [x] Quel griffoir choisir pour son chat ? (`meilleur-griffoir-chat.html`)
