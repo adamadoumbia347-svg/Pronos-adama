@@ -4,22 +4,25 @@ Ce fichier décrit comment écrire et publier un nouvel article. Il sert aux ses
 automatiques hebdomadaires comme à toute personne qui ajoute un article à la main.
 Il n'est pas publié sur le site (seul le dossier `docs/` l'est).
 
-## Rythme : chaque lundi, 3 articles
+## Rythme : 2 articles par semaine (lundi et jeudi), qui répondent à une question
 
 Éduc'Animaux est un **site d'information indépendant, sans publicité ni affiliation** : aucun lien
 commercial (Amazon ou autre), aucun bouton « Voir les prix », aucun contenu sponsorisé.
 `tools/verifier_site.py` signale comme problème tout lien commercial.
 
-Chaque lundi, on publie **1 article de conseil + 2 guides pratiques** :
-- l'article de conseil = le premier sujet non coché de « Conseils à venir » ;
-- les 2 guides = les 2 premiers sujets non cochés de « Guides pratiques à venir »
-  (on peut en prendre d'autres plus loin dans la liste s'ils sont plus proches du conseil du jour).
+Chaque lundi et chaque jeudi, on publie **1 article qui répond à une question précise** que les
+propriétaires tapent vraiment dans Google (« Pourquoi mon chat… ? », « Comment apprendre à… ? »,
+« Que faire quand… ? ») :
+- sujet = le premier non coché de « Conseils à venir » (le reformuler en question si besoin),
+  ou un sujet de « Guides pratiques à venir » une semaine sur deux, si la question y est plus utile ;
+- **la question dans le titre** (60 caractères au plus si possible) et **la réponse directe dès
+  le premier paragraphe** (2 ou 3 phrases), puis le détail pas à pas ;
+- un encadré « En bref », une FAQ de 3 ou 4 questions voisines, le renvoi au vétérinaire,
+  le paragraphe « Sources » en fin d'article ;
+- liens internes : au moins 3 articles ou guides existants, et le glossaire (`glossaire.html`)
+  ou les guides du langage corporel quand c'est pertinent.
 
-**Maillage obligatoire entre les trois** : l'article de conseil renvoie vers les 2 guides
-(dans le texte et dans « Pour aller plus loin ») ; chaque guide renvoie vers l'article de conseil
-et vers au moins un article ou guide existant.
-
-## Procédure (pour chacun des 3 articles)
+## Procédure (pour chaque article)
 
 1. Choisir le sujet comme indiqué ci-dessus.
    Vérifier dans `docs/conseils.html` qu'aucun article ne traite déjà ce sujet (sinon le cocher et passer au suivant).
@@ -27,7 +30,7 @@ et vers au moins un article ou guide existant.
    au format décrit plus bas. Modèles : `docs/rappel-chien.html` (conseil),
    `docs/meilleur-harnais-chien.html` (guide pratique).
 3. Publier : `python3 tools/publier_article.py articles/AAAA-MM-JJ-<slug>.html`
-   (publier d'abord les 2 guides, puis l'article de conseil, pour qu'il soit en tête).
+   .
 4. Vérifier : `python3 tools/verifier_site.py` doit afficher « Aucun problème ».
 5. Cocher les sujets dans les listes ci-dessous (`- [x]`) et ajouter les articles dans « Articles publiés ».
 6. Commiter sur `main` et pousser (`git push origin main`). GitHub Pages met le site
@@ -35,11 +38,11 @@ et vers au moins un article ou guide existant.
 
 ## Langues
 
-Les articles hebdomadaires sont publiés **en français, en anglais et en italien** : après les 3 articles français,
+Les articles hebdomadaires sont publiés **en français, en anglais et en italien** : après l'article français,
 écrire les traductions `articles/AAAA-MM-JJ-en-<slug>.html` et `articles/AAAA-MM-JJ-it-<slug>.html` (clé `lang: en` / `lang: it`,
 même slug, catégorie Dog/Puppy/Cat ou Cane/Cucciolo/Gatto,
 vouvoiement remplacé par « you » en anglais et le tutoiement en italien comme sur le reste du site italien),
-puis les publier avec `tools/publier_article.py` (guides d'abord). Méthode manuelle (ancienne) : créer
+puis les publier avec `tools/publier_article.py` . Méthode manuelle (ancienne) : créer
 `docs/en/<slug>.html` et/ou `docs/it/<slug>.html` (même nom de fichier, contenu traduit, `lang` et adresses
 `https://educanimaux.fr/en/…` ou `/it/…`),
 ajouter la carte dans `docs/en/conseils.html` / `docs/it/conseils.html`, puis lancer `python3 tools/langues.py`.
@@ -128,7 +131,7 @@ Pour présenter un type de matériel utile, utiliser un encadré **sans lien** :
 
 ## Conseils à venir
 
-Les sessions du lundi prennent le premier sujet non coché. On peut réordonner ou ajouter des sujets librement.
+Les sessions du lundi et du jeudi prennent le premier sujet non coché. On peut réordonner ou ajouter des sujets librement.
 
 - [x] Propreté du chiot : la méthode pour qu'il soit propre rapidement
 - [x] Chien qui aboie quand il est seul : comprendre et agir
@@ -153,7 +156,7 @@ Les sessions du lundi prennent le premier sujet non coché. On peut réordonner 
 
 ## Guides pratiques à venir
 
-Chaque lundi, les 2 premiers non cochés (entre parenthèses : l'article de conseil lié). Sans aucun lien marchand.
+Une semaine sur deux, on peut traiter le premier non coché, sous forme de question. Sans aucun lien marchand.
 
 - [x] Quel harnais choisir pour son chien ? (`meilleur-harnais-chien.html`)
 - [x] Quel griffoir choisir pour son chat ? (`meilleur-griffoir-chat.html`)
