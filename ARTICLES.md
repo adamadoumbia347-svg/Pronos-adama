@@ -142,7 +142,7 @@ Les sessions du lundi et du jeudi prennent le premier sujet non coché. On peut 
 - [x] Chien qui saute sur les gens : la méthode douce (2026-11-12)
 - [x] Chien qui a peur des pétards et de l'orage
 - [x] Habituer son chat à la caisse de transport et à la voiture (2026-11-12)
-- [ ] Rendre son lapin propre : bac à litière et astuces
+- [x] Rendre son lapin propre : bac à litière et astuces (2026-11-30)
 - [ ] Chiot qui pleure la nuit : que faire ?
 - [ ] Chien qui mange tout dehors : apprendre « laisse »
 - [ ] Présenter un nouveau chat à son chat
@@ -187,6 +187,7 @@ Quand une liste est presque vide, ajouter 6 nouveaux sujets utiles et non trait�
 
 ## Articles publiés
 
+- 2026-11-30 — Comment rendre son lapin propre ? La méthode du bac à litière (`lapin-propre-litiere.html`, FR/EN/IT)
 - 2026-10-15 — Comment apprendre le rappel à son chien en 7 étapes (`rappel-chien.html`)
 - 2026-10-15 — Chien qui tire en laisse : la méthode pour qu'il arrête (`marche-en-laisse.html`)
 - 2026-10-15 — Chat qui griffe le canapé : 6 solutions qui marchent (`chat-griffe-canape.html`)

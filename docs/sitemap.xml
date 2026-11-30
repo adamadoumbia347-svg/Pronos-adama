@@ -229,7 +229,6 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/chiot-mord.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
     <image:image><image:loc>https://educanimaux.fr/img/illu/proprete-moments.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -323,7 +322,6 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/kit-accueil-chiot.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/proprete-moments.svg</image:loc></image:image>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -340,6 +338,17 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/langage-corporel-chien.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/langage-corporel-chien.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/langage-corporel-chien.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://educanimaux.fr/lapin-propre-litiere.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/lapin-propre-litiere.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/lapin-propre-litiere.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/lapin-propre-litiere.html"/>
+    <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
+    <image:image><image:loc>https://educanimaux.fr/img/illu/portrait-chat.svg</image:loc></image:image>
+    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -599,7 +608,6 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/produits-tendance-animaux.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
     <image:image><image:loc>https://educanimaux.fr/img/illu/portrait-chat.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -617,7 +625,6 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/proprete-chiot.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/proprete-moments.svg</image:loc></image:image>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -857,7 +864,6 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/chiot-mord.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
     <image:image><image:loc>https://educanimaux.fr/img/illu/proprete-moments.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -949,7 +955,6 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/kit-accueil-chiot.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/proprete-moments.svg</image:loc></image:image>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -966,6 +971,17 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/langage-corporel-chien.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/langage-corporel-chien.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/langage-corporel-chien.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://educanimaux.fr/en/lapin-propre-litiere.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/lapin-propre-litiere.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/lapin-propre-litiere.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/lapin-propre-litiere.html"/>
+    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
+    <image:image><image:loc>https://educanimaux.fr/img/illu/portrait-chat.svg</image:loc></image:image>
+    <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1136,7 +1152,6 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/produits-tendance-animaux.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <image:image><image:loc>https://educanimaux.fr/img/illu/portrait-chat.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1154,7 +1169,6 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/proprete-chiot.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/proprete-moments.svg</image:loc></image:image>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1398,6 +1412,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/langage-corporel-chien.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/langage-corporel-chien.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/langage-corporel-chien.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://educanimaux.fr/it/lapin-propre-litiere.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/lapin-propre-litiere.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/lapin-propre-litiere.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/lapin-propre-litiere.html"/>
     <priority>0.7</priority>
   </url>
   <url>
