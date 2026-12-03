@@ -143,7 +143,7 @@ Les sessions du lundi et du jeudi prennent le premier sujet non coché. On peut 
 - [x] Chien qui a peur des pétards et de l'orage
 - [x] Habituer son chat à la caisse de transport et à la voiture (2026-11-12)
 - [x] Rendre son lapin propre : bac à litière et astuces (2026-11-30)
-- [ ] Chiot qui pleure la nuit : que faire ?
+- [x] Chiot qui pleure la nuit : que faire ?
 - [ ] Chien qui mange tout dehors : apprendre « laisse »
 - [ ] Présenter un nouveau chat à son chat
 - [ ] Chien et chat : les faire cohabiter sereinement
@@ -187,6 +187,7 @@ Quand une liste est presque vide, ajouter 6 nouveaux sujets utiles et non trait�
 
 ## Articles publiés
 
+- 2026-12-03 — Chiot qui pleure la nuit : pourquoi, et que faire ? (`chiot-pleure-la-nuit.html`, FR/EN/IT)
 - 2026-11-30 — Comment rendre son lapin propre ? La méthode du bac à litière (`lapin-propre-litiere.html`, FR/EN/IT)
 - 2026-10-15 — Comment apprendre le rappel à son chien en 7 étapes (`rappel-chien.html`)
 - 2026-10-15 — Chien qui tire en laisse : la méthode pour qu'il arrête (`marche-en-laisse.html`)
