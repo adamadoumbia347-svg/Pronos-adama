@@ -164,7 +164,7 @@ Une semaine sur deux, on peut traiter le premier non coché, sous forme de quest
 - [x] Jouets d'occupation pour chien seul : tapis de fouille, jouets à remplir… lequel choisir ? (chien qui aboie seul)
 - [x] Quelle caméra pour surveiller son chien ou son chat ? (chien qui aboie seul)
 - [x] Quelle litière choisir pour son chat ? (pipi hors litière) (2026-10-23)
-- [ ] Quel bac ou maison de toilette choisir pour son chat ? (pipi hors litière)
+- [x] Quel bac ou maison de toilette choisir pour son chat ? (pipi hors litière) (2026-12-07)
 - [x] Quelles friandises d'éducation choisir pour son chien ? (assis, couché, pas bouger) (2026-10-26)
 - [x] Quelle pochette à friandises choisir ? (clicker training) (2026-10-26)
 - [ ] Quelle laisse choisir pour son chien ? (chien qui saute sur les gens / marche en laisse)
@@ -187,6 +187,7 @@ Quand une liste est presque vide, ajouter 6 nouveaux sujets utiles et non trait�
 
 ## Articles publiés
 
+- 2026-12-07 — Quel bac à litière choisir pour son chat ? Le guide (`choisir-bac-litiere-chat.html`, FR/EN/IT)
 - 2026-12-03 — Chiot qui pleure la nuit : pourquoi, et que faire ? (`chiot-pleure-la-nuit.html`, FR/EN/IT)
 - 2026-11-30 — Comment rendre son lapin propre ? La méthode du bac à litière (`lapin-propre-litiere.html`, FR/EN/IT)
 - 2026-10-15 — Comment apprendre le rappel à son chien en 7 étapes (`rappel-chien.html`)
