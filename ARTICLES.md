@@ -144,7 +144,7 @@ Les sessions du lundi et du jeudi prennent le premier sujet non coché. On peut 
 - [x] Habituer son chat à la caisse de transport et à la voiture (2026-11-12)
 - [x] Rendre son lapin propre : bac à litière et astuces (2026-11-30)
 - [x] Chiot qui pleure la nuit : que faire ?
-- [ ] Chien qui mange tout dehors : apprendre « laisse »
+- [x] Chien qui mange tout dehors : apprendre « laisse »
 - [ ] Présenter un nouveau chat à son chat
 - [ ] Chien et chat : les faire cohabiter sereinement
 - [ ] Apprendre à son perroquet à monter sur la main
@@ -187,6 +187,7 @@ Quand une liste est presque vide, ajouter 6 nouveaux sujets utiles et non trait�
 
 ## Articles publiés
 
+- 2026-12-10 — Chien qui mange tout dehors : comment lui apprendre « laisse » ? (`chien-mange-tout-dehors.html`, FR/EN/IT)
 - 2026-12-07 — Quel bac à litière choisir pour son chat ? Le guide (`choisir-bac-litiere-chat.html`, FR/EN/IT)
 - 2026-12-03 — Chiot qui pleure la nuit : pourquoi, et que faire ? (`chiot-pleure-la-nuit.html`, FR/EN/IT)
 - 2026-11-30 — Comment rendre son lapin propre ? La méthode du bac à litière (`lapin-propre-litiere.html`, FR/EN/IT)
