@@ -145,7 +145,7 @@ Les sessions du lundi et du jeudi prennent le premier sujet non coché. On peut 
 - [x] Rendre son lapin propre : bac à litière et astuces (2026-11-30)
 - [x] Chiot qui pleure la nuit : que faire ?
 - [x] Chien qui mange tout dehors : apprendre « laisse »
-- [ ] Présenter un nouveau chat à son chat
+- [x] Présenter un nouveau chat à son chat
 - [ ] Chien et chat : les faire cohabiter sereinement
 - [ ] Apprendre à son perroquet à monter sur la main
 - [ ] Couper les griffes de son chien sans stress
@@ -187,6 +187,7 @@ Quand une liste est presque vide, ajouter 6 nouveaux sujets utiles et non trait�
 
 ## Articles publiés
 
+- 2026-12-16 — Comment présenter un nouveau chat à son chat ? (`presenter-nouveau-chat.html`, FR/EN/IT)
 - 2026-12-10 — Chien qui mange tout dehors : comment lui apprendre « laisse » ? (`chien-mange-tout-dehors.html`, FR/EN/IT)
 - 2026-12-07 — Quel bac à litière choisir pour son chat ? Le guide (`choisir-bac-litiere-chat.html`, FR/EN/IT)
 - 2026-12-03 — Chiot qui pleure la nuit : pourquoi, et que faire ? (`chiot-pleure-la-nuit.html`, FR/EN/IT)
