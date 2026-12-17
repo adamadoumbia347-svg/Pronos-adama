@@ -5,7 +5,6 @@
     <lastmod>2026-10-31</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/adopter-chiot-noel.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -30,7 +29,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/apprendre-assis-couche-pas-bouger.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/apprendre-assis-couche-pas-bouger.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -180,7 +178,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/chien-aboie-seul.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/chien-aboie-seul.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -188,7 +185,6 @@
     <lastmod>2026-10-31</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/chien-froid-hiver.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -199,7 +195,6 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/chien-mange-tout-dehors.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -207,7 +202,6 @@
     <lastmod>2026-10-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/chien-peur-petards-orage.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -215,7 +209,6 @@
     <lastmod>2026-11-12</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/chien-saute-sur-les-gens.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -257,13 +250,22 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://educanimaux.fr/choisir-museliere-chien.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/choisir-museliere-chien.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/choisir-museliere-chien.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/choisir-museliere-chien.html"/>
+    <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
+    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://educanimaux.fr/clicker-training-debutant.html</loc>
     <lastmod>2026-11-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/clicker-training-debutant.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/clicker-training-debutant.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/clicker-training-debutant.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -319,7 +321,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/idees-cadeaux-noel-chien-chat.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/idees-cadeaux-noel-chien-chat.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -379,7 +380,6 @@
     <image:image><image:loc>https://educanimaux.fr/img/illu/laisse.svg</image:loc></image:image>
     <image:image><image:loc>https://educanimaux.fr/img/illu/harnais.svg</image:loc></image:image>
     <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -425,7 +425,6 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/meilleur-harnais-chien.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/harnais.svg</image:loc></image:image>
     <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -435,7 +434,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/meilleure-camera-animaux.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/meilleure-camera-animaux.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -454,7 +452,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/meilleure-pochette-friandises.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/meilleure-pochette-friandises.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -464,7 +461,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/meilleures-friandises-education-chien.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/meilleures-friandises-education-chien.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -474,7 +470,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/meilleurs-jeux-intelligence-chien.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/meilleurs-jeux-intelligence-chien.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -493,7 +488,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/meilleurs-jouets-occupation-chien.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/meilleurs-jouets-occupation-chien.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -527,7 +521,6 @@
     <lastmod>2026-10-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/noel-dangers-chien-chat.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -772,7 +765,6 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/rappel-chien.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/rappel.svg</image:loc></image:image>
     <image:image><image:loc>https://educanimaux.fr/img/illu/assis-leurre.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -797,7 +789,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/apprendre-assis-couche-pas-bouger.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/apprendre-assis-couche-pas-bouger.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -858,7 +849,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/chien-aboie-seul.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/chien-aboie-seul.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -869,7 +859,6 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/chien-mange-tout-dehors.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/assis-couche-pasbouger.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -911,13 +900,22 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://educanimaux.fr/en/choisir-museliere-chien.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/choisir-museliere-chien.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/choisir-museliere-chien.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/choisir-museliere-chien.html"/>
+    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
+    <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://educanimaux.fr/en/clicker-training-debutant.html</loc>
     <lastmod>2026-11-02</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/clicker-training-debutant.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/clicker-training-debutant.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/clicker-training-debutant.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/assis-couche-pasbouger.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -968,7 +966,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/idees-cadeaux-noel-chien-chat.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/idees-cadeaux-noel-chien-chat.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1032,7 +1029,6 @@
     <image:image><image:loc>https://educanimaux.fr/img/illu/laisse.svg</image:loc></image:image>
     <image:image><image:loc>https://educanimaux.fr/img/illu/harnais.svg</image:loc></image:image>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1057,7 +1053,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/meilleur-clicker.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/meilleur-clicker.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1078,7 +1073,6 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/meilleur-harnais-chien.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/harnais.svg</image:loc></image:image>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1088,7 +1082,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/meilleure-camera-animaux.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/meilleure-camera-animaux.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1107,7 +1100,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/meilleure-pochette-friandises.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/meilleure-pochette-friandises.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1117,7 +1109,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/meilleures-friandises-education-chien.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/meilleures-friandises-education-chien.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1127,7 +1118,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/meilleurs-jeux-intelligence-chien.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/meilleurs-jeux-intelligence-chien.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/assis-couche-pasbouger.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1146,7 +1136,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/meilleurs-jouets-occupation-chien.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/meilleurs-jouets-occupation-chien.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1232,7 +1221,6 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/rappel-chien.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/rappel.svg</image:loc></image:image>
     <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chiot-jouet.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1368,6 +1356,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/choisir-bac-litiere-chat.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/choisir-bac-litiere-chat.html"/>
     <image:image><image:loc>https://educanimaux.fr/img/illu/portrait-chat.svg</image:loc></image:image>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://educanimaux.fr/it/choisir-museliere-chien.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/choisir-museliere-chien.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/choisir-museliere-chien.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/choisir-museliere-chien.html"/>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1641,6 +1637,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/presenter-nouveau-chat.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/presenter-nouveau-chat.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/presenter-nouveau-chat.html"/>
+    <image:image><image:loc>https://educanimaux.fr/img/illu/portrait-chat.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>

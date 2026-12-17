@@ -174,7 +174,7 @@ Une semaine sur deux, on peut traiter le premier non coché, sous forme de quest
 - [ ] Quel bac à litière et quel foin pour son lapin ? (lapin propre)
 - [ ] Quels jouets à mâcher pour un chiot ? (chiot qui pleure la nuit / chiot qui mord)
 - [ ] Quel parc ou quelle cage pour un chiot ? (chiot qui pleure la nuit)
-- [ ] Quelle muselière panier choisir (et comment l'habituer en douceur) ? (chien qui mange tout dehors)
+- [x] Quelle muselière panier choisir (et comment l'habituer en douceur) ? (chien qui mange tout dehors) (2026-12-17)
 - [x] Quels jouets choisir pour un chat d'intérieur ? (présenter un nouveau chat / chaton qui mord) (2026-11-02)
 - [ ] Quel arbre à chat choisir ? (chien et chat)
 - [ ] Quels jouets et perchoirs pour un perroquet ? (perroquet sur la main)
@@ -187,6 +187,7 @@ Quand une liste est presque vide, ajouter 6 nouveaux sujets utiles et non trait�
 
 ## Articles publiés
 
+- 2026-12-17 — Quelle muselière choisir pour son chien, et comment l'habituer ? (`choisir-museliere-chien.html`, FR/EN/IT)
 - 2026-12-16 — Comment présenter un nouveau chat à son chat ? (`presenter-nouveau-chat.html`, FR/EN/IT)
 - 2026-12-10 — Chien qui mange tout dehors : comment lui apprendre « laisse » ? (`chien-mange-tout-dehors.html`, FR/EN/IT)
 - 2026-12-07 — Quel bac à litière choisir pour son chat ? Le guide (`choisir-bac-litiere-chat.html`, FR/EN/IT)
