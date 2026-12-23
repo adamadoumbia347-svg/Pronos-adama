@@ -146,7 +146,7 @@ Les sessions du lundi et du jeudi prennent le premier sujet non coché. On peut 
 - [x] Chiot qui pleure la nuit : que faire ?
 - [x] Chien qui mange tout dehors : apprendre « laisse »
 - [x] Présenter un nouveau chat à son chat
-- [ ] Chien et chat : les faire cohabiter sereinement
+- [x] Chien et chat : les faire cohabiter sereinement
 - [ ] Apprendre à son perroquet à monter sur la main
 - [ ] Couper les griffes de son chien sans stress
 - [ ] Chien réactif en laisse face aux autres chiens
@@ -187,6 +187,7 @@ Quand une liste est presque vide, ajouter 6 nouveaux sujets utiles et non trait�
 
 ## Articles publiés
 
+- 2026-12-23 — Chien et chat : comment les faire cohabiter sereinement ? (`chien-chat-cohabiter.html`, FR/EN/IT)
 - 2026-12-17 — Quelle muselière choisir pour son chien, et comment l'habituer ? (`choisir-museliere-chien.html`, FR/EN/IT)
 - 2026-12-16 — Comment présenter un nouveau chat à son chat ? (`presenter-nouveau-chat.html`, FR/EN/IT)
 - 2026-12-10 — Chien qui mange tout dehors : comment lui apprendre « laisse » ? (`chien-mange-tout-dehors.html`, FR/EN/IT)
