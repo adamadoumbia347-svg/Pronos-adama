@@ -147,7 +147,7 @@ Les sessions du lundi et du jeudi prennent le premier sujet non coché. On peut 
 - [x] Chien qui mange tout dehors : apprendre « laisse »
 - [x] Présenter un nouveau chat à son chat
 - [x] Chien et chat : les faire cohabiter sereinement
-- [ ] Apprendre à son perroquet à monter sur la main
+- [x] Apprendre à son perroquet à monter sur la main
 - [ ] Couper les griffes de son chien sans stress
 - [ ] Chien réactif en laisse face aux autres chiens
 - [ ] Occuper son chien en appartement : 10 jeux d'intelligence
@@ -187,6 +187,7 @@ Quand une liste est presque vide, ajouter 6 nouveaux sujets utiles et non trait�
 
 ## Articles publiés
 
+- 2026-12-28 — Comment apprendre à son perroquet à monter sur la main ? (`perroquet-monter-sur-la-main.html`, FR/EN/IT)
 - 2026-12-24 — Quelle laisse choisir pour son chien ? (`choisir-laisse-chien.html`, FR/EN/IT)
 - 2026-12-23 — Chien et chat : comment les faire cohabiter sereinement ? (`chien-chat-cohabiter.html`, FR/EN/IT)
 - 2026-12-17 — Quelle muselière choisir pour son chien, et comment l'habituer ? (`choisir-museliere-chien.html`, FR/EN/IT)

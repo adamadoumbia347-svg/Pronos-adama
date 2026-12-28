@@ -524,6 +524,14 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://educanimaux.fr/perroquet-monter-sur-la-main.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/perroquet-monter-sur-la-main.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/perroquet-monter-sur-la-main.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/perroquet-monter-sur-la-main.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://educanimaux.fr/peut-il-boire-lait.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/peut-il-boire-lait.html"/>
     <priority>0.7</priority>
@@ -1160,6 +1168,14 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://educanimaux.fr/en/perroquet-monter-sur-la-main.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/perroquet-monter-sur-la-main.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/perroquet-monter-sur-la-main.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/perroquet-monter-sur-la-main.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://educanimaux.fr/en/presenter-nouveau-chat.html</loc>
     <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/presenter-nouveau-chat.html"/>
@@ -1305,7 +1321,6 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/chien-chat-cohabiter.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/chien-chat-cohabiter.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/chien-chat-cohabiter.html"/>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1314,7 +1329,6 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/chien-mange-tout-dehors.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/chien-mange-tout-dehors.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/chien-mange-tout-dehors.html"/>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1369,7 +1383,6 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/choisir-museliere-chien.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/choisir-museliere-chien.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/choisir-museliere-chien.html"/>
-    <image:image><image:loc>https://educanimaux.fr/img/illu/chat-clicker.svg</image:loc></image:image>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1616,6 +1629,14 @@
     <image:image><image:loc>https://educanimaux.fr/img/illu/lapin.svg</image:loc></image:image>
     <image:image><image:loc>https://educanimaux.fr/img/illu/rat-furet.svg</image:loc></image:image>
     <image:image><image:loc>https://educanimaux.fr/img/illu/oiseau-main.svg</image:loc></image:image>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://educanimaux.fr/it/perroquet-monter-sur-la-main.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://educanimaux.fr/perroquet-monter-sur-la-main.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://educanimaux.fr/en/perroquet-monter-sur-la-main.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://educanimaux.fr/it/perroquet-monter-sur-la-main.html"/>
     <priority>0.7</priority>
   </url>
   <url>
