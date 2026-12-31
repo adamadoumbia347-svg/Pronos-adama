@@ -168,7 +168,7 @@ Une semaine sur deux, on peut traiter le premier non coché, sous forme de quest
 - [x] Quelles friandises d'éducation choisir pour son chien ? (assis, couché, pas bouger) (2026-10-26)
 - [x] Quelle pochette à friandises choisir ? (clicker training) (2026-10-26)
 - [x] Quelle laisse choisir pour son chien ? (chien qui saute sur les gens / marche en laisse) (2026-12-24)
-- [ ] Quelle longe choisir pour travailler le rappel ? (rappel)
+- [x] Quelle longe choisir pour travailler le rappel ? (rappel) (2026-12-31)
 - [ ] Peur des pétards et de l'orage : quels accessoires peuvent aider ? (peur des pétards)
 - [ ] Quelle caisse de transport choisir pour son chat ? (caisse de transport)
 - [ ] Quel bac à litière et quel foin pour son lapin ? (lapin propre)
@@ -187,6 +187,7 @@ Quand une liste est presque vide, ajouter 6 nouveaux sujets utiles et non trait�
 
 ## Articles publiés
 
+- 2026-12-31 — Quelle longe choisir pour travailler le rappel ? (`choisir-longe-chien.html`, FR/EN/IT)
 - 2026-12-28 — Comment apprendre à son perroquet à monter sur la main ? (`perroquet-monter-sur-la-main.html`, FR/EN/IT)
 - 2026-12-24 — Quelle laisse choisir pour son chien ? (`choisir-laisse-chien.html`, FR/EN/IT)
 - 2026-12-23 — Chien et chat : comment les faire cohabiter sereinement ? (`chien-chat-cohabiter.html`, FR/EN/IT)
